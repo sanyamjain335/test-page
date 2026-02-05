@@ -7,7 +7,7 @@
 </head>
 <body>
 
-<!-- Hidden background video (audio only) -->
+<!-- Hidden video for background music -->
 <video id="bgVideo" loop playsinline muted style="display:none;">
     <source src="assets/music.mp4" type="video/mp4">
 </video>
@@ -19,18 +19,20 @@
 </div>
 
 <div id="screen1" class="screen">
-    <h2>Do you remember our first smile together? 😊</h2>
-    <p>Because I do… every single day.</p>
+    <h2>Our Story 💫</h2>
+    <p>Every moment with you is my favorite memory.</p>
     <button onclick="nextScreen()">Next 💖</button>
 </div>
 
 <div id="screen2" class="screen">
-    <h2>Reasons I Love You 💘</h2>
-    <ul>
-        <li>Your smile lights up my world ✨</li>
-        <li>You make ordinary days magical 🌈</li>
-        <li>You’re my best friend ❤️</li>
-    </ul>
+    <h2>Us, Through Time 💘</h2>
+
+    <div class="photo-slider">
+        <img id="sliderImage" src="assets/photos/1.jpeg" alt="Us ❤️">
+    </div>
+
+    <p class="photo-caption">Every picture has my heart in it ❤️</p>
+
     <button onclick="nextScreen()">One Last Thing 💍</button>
 </div>
 
