@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>For My Forever ❤️</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Hidden background video (audio only) -->
+<video id="bgVideo" loop playsinline muted style="display:none;">
+    <source src="assets/music.mp4" type="video/mp4">
+</video>
+
+<div id="intro" class="screen active">
+    <h1>Hey My Love ❤️</h1>
+    <p>I made something special just for you…</p>
+    <button onclick="startExperience()">Start 💕</button>
+</div>
+
+<div id="screen1" class="screen">
+    <h2>Do you remember our first smile together? 😊</h2>
+    <p>Because I do… every single day.</p>
+    <button onclick="nextScreen()">Next 💖</button>
+</div>
+
+<div id="screen2" class="screen">
+    <h2>Reasons I Love You 💘</h2>
+    <ul>
+        <li>Your smile lights up my world ✨</li>
+        <li>You make ordinary days magical 🌈</li>
+        <li>You’re my best friend ❤️</li>
+    </ul>
+    <button onclick="nextScreen()">One Last Thing 💍</button>
+</div>
+
+<div id="final" class="screen">
+    <h1>Will you be my Valentine… forever? 💖</h1>
+    <button id="yesBtn" onclick="celebrate()">YES 💕</button>
+    <button id="noBtn" onmouseover="moveNo()">No 😜</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
